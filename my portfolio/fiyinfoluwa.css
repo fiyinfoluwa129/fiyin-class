@@ -1,0 +1,27 @@
+p{
+    color: rgb(133, 9, 9);
+}
+
+html{
+    background-color: rgb(26, 5, 34);
+}
+
+h1{
+    color: rgb(211, 181, 11);
+}
+
+ol{
+    color: cornsilk;
+}
+
+ul{
+    color: azure;
+}
+ 
+a{
+    color: rgb(43, 172, 18);
+}
+
+.home{
+    color: #0c8b76;
+}
